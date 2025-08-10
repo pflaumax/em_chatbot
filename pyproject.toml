@@ -1,0 +1,38 @@
+[project]
+name = "event_manger_chatbot"
+version = "0.1.0"
+description = "AI chatbot support for event management"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = [
+    # Add your production dependencies here
+    "pre-commit>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=24.0,<25.0",
+    "isort>=5.13,<6.0",
+    "flake8>=7.0,<8.0",
+    "flake8-bugbear>=24.0,<25.0",
+    "flake8-quotes>=3.4,<4.0",
+    "flake8-import-order>=0.18,<0.19",
+    "flake8-docstrings>=1.7,<2.0",
+    "mypy>=1.8,<2.0",
+    "types-requests>=2.31,<3.0",
+    "types-PyYAML>=6.0,<7.0",
+    "types-toml>=0.10,<1.0",
+    "pytest>=8.0,<9.0",
+    "pytest-cov>=4.0,<5.0",
+    "pytest-mock>=3.12,<4.0",
+    "pip-tools>=7.4,<8.0"
+]
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+skip-string-normalization = false
+
+[tool.isort]
+profile = "black"
+line_length = 88
